@@ -82,6 +82,7 @@ reviews:
         instructions: |
           Source code, comments, identifiers, logs, error messages, workflow comments, and commit or PR text must be written in English.
           Explicit localization tables (`apps/desktop/src/i18n/`, `crates/fcode-tui/src/i18n/`, `tr/`) and localized documentation (`locales/`, `docs/localized/`, `tr/blog/`) are exempt.
+          Bilingual portal localization files in `ftooling.github.io` (`.vitepress/data/blog-posts.json`, `.vitepress/theme/BlogIndex.vue`, `.vitepress/theme/BlogLayout.vue`, `.vitepress/config.mts`, and localized strings/assertions in `scripts/*.mjs`) are also exempt.
           Unicode box-drawing characters, math symbols, and UI icons are allowed.
       - name: "No Em-Dashes"
         mode: "warning"
